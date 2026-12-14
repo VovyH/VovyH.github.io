@@ -63,11 +63,24 @@ redirect_from:
           <span class="hp-item-role lang-zh">算法研发</span>
           <span class="hp-item-role lang-en">Algorithm Engineer</span>
         </div>
-        <span class="hp-item-date lang-zh">2026.09 – 至今</span>
-        <span class="hp-item-date lang-en">2026.09 – Present</span>
+        <span class="hp-item-date lang-zh">2026.10 – 至今</span>
+        <span class="hp-item-date lang-en">2026.10 – Present</span>
       </div>
       <p class="hp-item-desc lang-zh">负责垂域大模型后训练、在线领域适配方法（IPD）研发，以及决策模型的数据迭代优化。</p>
       <p class="hp-item-desc lang-en">Working on vertical-domain LLM post-training, online domain adaptation (IPD), and iterative data optimization for decision models.</p>
+    </li>
+    <li class="hp-item">
+      <div class="hp-item-head">
+        <div>
+          <span class="hp-item-title lang-zh">公牛集团</span>
+          <span class="hp-item-title lang-en">Bull Group</span>
+          <span class="hp-item-role lang-zh">算法研发</span>
+          <span class="hp-item-role lang-en">Algorithm Engineer</span>
+        </div>
+        <span class="hp-item-date">2026.09 – 2026.10</span>
+      </div>
+      <p class="hp-item-desc lang-zh">负责 Agent 开发，以及 IMU 与 Audio 模型在宠物行为识别场景中的算法预研工作。</p>
+      <p class="hp-item-desc lang-en">Worked on agent development and preliminary research applying IMU and audio models to pet behavior recognition.</p>
     </li>
     <li class="hp-item">
       <div class="hp-item-head">
