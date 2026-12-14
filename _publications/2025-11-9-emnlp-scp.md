@@ -1,4 +1,15 @@
-# [EMNLP2025]💊 Sugar-Coated Poison: Benign Generation Unlocks Jailbreaking
+---
+title: "Sugar-Coated Poison: Benign Generation Unlocks Jailbreaking"
+collection: publications
+category: conferences
+permalink: /publications/2025-11-9-emnlp-scp
+excerpt: "Uncovers how benign content generation shifts model attention to unlock LLM jailbreaking, and introduces Part-of-Speech Defense (POSD)."
+date: 2025-11-09
+venue: "EMNLP 2025 (First Author)"
+paperurl: "https://arxiv.org/abs/2504.05652"
+---
+
+# [EMNLP2025] Sugar-Coated Poison: Benign Generation Unlocks Jailbreaking
 
 This repository provides the implementation details for **SCP** and **POSD** to evaluate the vulnerability of large language models (LLMs) to content generation attacks. We also include comprehensive experimental results for various models to demonstrate the effectiveness of our approach.
 

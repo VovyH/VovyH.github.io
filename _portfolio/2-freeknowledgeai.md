@@ -1,3 +1,9 @@
+---
+title: "FreeKnowledge AI: Free External Knowledge Search Agent"
+excerpt: "Open-source free external knowledge search interface built on InternLM (3k+ PyPI downloads)."
+collection: portfolio
+---
+
 # 🔍FreeKnowledge AI
 ![GitHub License](https://img.shields.io/github/license/VovyH/FreeKnowledge_AI?tab=MIT-1-ov-file)
 ![PyPI - Format](https://img.shields.io/pypi/format/FreeKnowledge-AI)

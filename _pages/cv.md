@@ -7,127 +7,119 @@ redirect_from:
   - /resume
 ---
 
-教育经历 Education
-======
-* **Ph.D in CS, Waseda University, 2021 - 2024**
-  * 指导教授: 酒井哲也 ([Prof. Tetsuya Sakai](http://sakailab.com/tetsuya/))
-  * 副指导教授：亀山 渉 (Prof. Wataru Kameyama)
-  * 客座学生指导教授: 杨余久 ([Prof. Yujiu Yang](https://www.sigs.tsinghua.edu.cn/yyj_en/main.htm))
-  * 研究方向: 基础大模型（大多模态模型，大语言模型）, 人类价值观对齐。
-  * Thesis: Towards Building a DIKW Pyramid for Conversational Systems
-* **M.S. in CS, Waseda University, 2019 - 2021**
-  * 指导教授: 酒井哲也 (Tetsuya Sakai)
-  * 研究方向:自然语言处理,多模态。
-  * Thesis: Learning Multimodal Interaction Representations from Trilinear Transformers for Visual Question Answering
-* **B.S. in CS, Waseda University, 2015 - 2019**
-  * 指导教授: 酒井哲也 (Tetsuya Sakai)
-  * Thesis: Toxic Comment Classification Challenge based on CNN, RNN and BERT
+<div class="hp-topbar">
+  <p class="hp-tagline">
+    <span class="lang-zh">邬雨航 · 简历概览</span>
+    <span class="lang-en">Yuhang Wu &middot; Curriculum Vitae</span>
+  </p>
+  <div class="hp-lang-switch" role="group" aria-label="Language switch">
+    <button type="button" class="hp-lang-btn" data-set-lang="zh">中文</button>
+    <button type="button" class="hp-lang-btn" data-set-lang="en">EN</button>
+  </div>
+</div>
 
-履历 Employment History
-======
-* **2025.01 - Present: 博士后**
-  * 清华大学
-  * 指导老师: 杨余久 (Prof. Yujiu Yang)
-  * 研究方向: 可控生成, 具身智能
+<div class="hp-section">
+  <h2 class="hp-section-title">
+    <span class="lang-zh">教育背景</span>
+    <span class="lang-en">Education</span>
+  </h2>
+  <ul class="hp-list">
+    <li class="hp-item">
+      <div class="hp-item-head">
+        <div>
+          <span class="hp-item-title lang-zh">上海工程技术大学</span>
+          <span class="hp-item-title lang-en">Shanghai University of Engineering Science</span>
+          <span class="hp-item-role lang-zh">电子电气工程学院 · 电子信息 · 硕士</span>
+          <span class="hp-item-role lang-en">M.Eng. in Electronic Information</span>
+        </div>
+        <span class="hp-item-date">2024.09 – 2027.06</span>
+      </div>
+    </li>
+    <li class="hp-item">
+      <div class="hp-item-head">
+        <div>
+          <span class="hp-item-title lang-zh">长沙理工大学</span>
+          <span class="hp-item-title lang-en">Changsha University of Science &amp; Technology</span>
+          <span class="hp-item-role lang-zh">城南学院 · 计算机科学与技术 · 本科</span>
+          <span class="hp-item-role lang-en">B.Eng. in Computer Science and Technology</span>
+        </div>
+        <span class="hp-item-date">2020.09 – 2024.06</span>
+      </div>
+    </li>
+  </ul>
+</div>
 
-* **2023.10 - 2024.02: 研究助理**
-  * Hong Kong University of Science and Technology (HKUST)
-  * 指导老师: 付杰
-  * 科研合作, 助团队管理, 日常事务
+<div class="hp-section">
+  <h2 class="hp-section-title">
+    <span class="lang-zh">工作经历</span>
+    <span class="lang-en">Work Experience</span>
+  </h2>
+  <ul class="hp-list">
+    <li class="hp-item">
+      <div class="hp-item-head">
+        <div>
+          <span class="hp-item-title lang-zh">追一科技</span>
+          <span class="hp-item-title lang-en">Zhuiyi Technology</span>
+          <span class="hp-item-role lang-zh">算法研发</span>
+          <span class="hp-item-role lang-en">Algorithm Engineer</span>
+        </div>
+        <span class="hp-item-date lang-zh">2026.09 – 至今</span>
+        <span class="hp-item-date lang-en">2026.09 – Present</span>
+      </div>
+      <p class="hp-item-desc lang-zh">负责垂域大模型后训练、在线领域适配方法（IPD）研发，以及决策模型的数据迭代优化。</p>
+      <p class="hp-item-desc lang-en">Working on vertical-domain LLM post-training, online domain adaptation (IPD), and iterative data optimization for decision models.</p>
+    </li>
+    <li class="hp-item">
+      <div class="hp-item-head">
+        <div>
+          <span class="hp-item-title lang-zh">深圳元半科技</span>
+          <span class="hp-item-title lang-en">Shenzhen Yuanban Technology</span>
+          <span class="hp-item-role lang-zh">算法研发</span>
+          <span class="hp-item-role lang-en">Algorithm Engineer</span>
+        </div>
+        <span class="hp-item-date">2026.06 – 2026.09</span>
+      </div>
+      <p class="hp-item-desc lang-zh">主导 Catellect-VL 猫咪视觉行为识别多模态模型研发，涵盖数据构建、多阶段 SFT、压缩输出 RL 与剪枝蒸馏端侧 NPU 部署。</p>
+      <p class="hp-item-desc lang-en">Led Catellect-VL, a multimodal feline behavior recognition model covering data curation, multi-stage SFT, compressed-output RL, and pruning/distillation for edge NPU deployment.</p>
+    </li>
+    <li class="hp-item">
+      <div class="hp-item-head">
+        <div>
+          <span class="hp-item-title lang-zh">南湖研究院</span>
+          <span class="hp-item-title lang-en">Nanhu Laboratory</span>
+          <span class="hp-item-role lang-zh">预训练算法研发</span>
+          <span class="hp-item-role lang-en">Pre-training Algorithm Engineer</span>
+        </div>
+        <span class="hp-item-date">2026.03 – 2026.06</span>
+      </div>
+      <p class="hp-item-desc lang-zh">参与 14B 混合架构大模型（Qwen3.5 + Mamba2）研发与继续预训练层级可解释分配分析，并完成全参训练加速调优。</p>
+      <p class="hp-item-desc lang-en">Contributed to 14B hybrid-architecture LLM (Qwen3.5 + Mamba2) development, interpretable layer allocation for continued pre-training, and full-parameter training acceleration.</p>
+    </li>
+    <li class="hp-item">
+      <div class="hp-item-head">
+        <div>
+          <span class="hp-item-title lang-zh">上海人工智能实验室</span>
+          <span class="hp-item-title lang-en">Shanghai AI Laboratory</span>
+          <span class="hp-item-role lang-zh">后训练与 Agent 研发</span>
+          <span class="hp-item-role lang-en">Post-Training &amp; Agent Engineer</span>
+        </div>
+        <span class="hp-item-date">2024.07 – 2024.12</span>
+      </div>
+      <p class="hp-item-desc lang-zh">负责轻量模型后训练与多智能体应用开发，开源 SuiDynastyLM、MultiAgent-Search 与 FreeKnowledgeAI，获书生实训营优秀营员及十佳项目。</p>
+      <p class="hp-item-desc lang-en">Worked on lightweight LLM post-training and multi-agent applications; open-sourced SuiDynastyLM, MultiAgent-Search, and FreeKnowledgeAI (Top-10 Project &amp; Outstanding Member, InternLM Camp).</p>
+    </li>
+  </ul>
+</div>
 
-* **2021.05 - 2021.10: 算法实习生**
-  * 粤港澳大湾区数字经济研究院 CCNL-认知计算与自然语言研究中心
-  * 指导老师: 张家兴, 甘如饴
-  * 主要工作内容：致力于研究AIGC相关的基础模型,比如，统一的语言模型、多模态大模型。如，太乙系列大模型，二郎神系列等。
-  * Paper：https://arxiv.org/abs/2209.02970
-  * Github: [Fengshenbang-LM](https://github.com/IDEA-CCNL/Fengshenbang-LM)
-  * Huggingface: https://huggingface.co/IDEA-CCNL
-
-<p align=center>
-  <img src="/images/cv/fsb-project.png" width="80%">
-</p>
-
-* **2021.05 - 2021.10: 策略算法实习生**
-  * 深圳市腾讯计算机系统有限公司 CDG-广告产品技术部
-  * 指导老师: 杨建博
-  * 主要工作内容：多模态广告推荐相关的研究 (多模态图神经网络, 已中ACM MM 2022)
-
-<p align="center">
-  <img src="/images/cv/c1.png" width="40%">
-  <img src="/images/cv/c2.png" width="40%">
-</p>
-
-专业服务 Professional Services
-======
-
-**高级成员**
-  * AC区域主席：ACL ARR 2025 October
-  * Senior PC Member：WSDM 2026
-
-**审稿员**
-  * 会议: SIGIR, ACL, EMNLP, ACM MM, CVPR, CoLM, WSDM
-  * 期刊: TCSVT
-
-**组织者**
-
-* [REV-RAG Workshop](http://sakailab.com/brev-rag/)
-
-主要2目标是推动对 RAG 系统的评估，使其超越传统的评估标准（如相关性、正确性或有根据性）。它旨在鼓励和探讨其他维度的评估标准，例如：群体公平性 (group fairness),谦逊度 (modesty)（即 RAG 系统对其回答所附加的置信度分数是否与回答的准确性一致）,以及其他在传统评估中可能被忽视的方面。
-
-* [NTCIR 2022 WWW-4 Task](https://research.nii.ac.jp/ntcir/ntcir-16/organizers.html)
-
-这个任务主要是即时网络搜索（即针对给定的搜索主题进行网页的排名检索），其中包括中文和英文子任务。任务的目标是量化网络搜索技术的进步（以搜索引擎结果页面“首屏”的质量为标准），并解决可重复性（即某个研究小组X报告的结果能否在相同数据上被研究小组Y复现）和可再现性（即某个研究小组X报告的结果能否在不同数据上被研究小组Y再现）的问题。
-
-* [NTCIR 2025 FairWeb-2 Task](https://research.nii.ac.jp/ntcir/ntcir-18/organizers.html)
-
-该任务包含两个子任务：Web搜索(WS)子任务和对话式搜索(CS)子任务。主要研究问题：对于那些不如其他实体知名但同样相关的实体，能否在搜索结果中给予应有的曝光度？即，任务不仅关注相关性，还关注从多个角度确保搜索结果的公平曝光。与上一届（NTCIR-17 Fair Web-1）的主要区别：WS子任务新增了可复现性（reproducibility）要求。CS子任务是新引入的，用于处理文本对话场景下的搜索。目标：推动公平信息检索和推荐，鼓励参与者从不同视角考虑搜索公平性。
-
-**教程讲师 (Tutorial Speaker)**
-
-* NCAA 2023: [Large Models bridge the Digital-Real World Gap: from Understanding to Generation](https://dl2link.com/ncaa2023/program/tutorialSpeakers/#page-anchor)
-
-**特邀作者**
-
-* 2023.04 - 2024.02: [Readpaper](https://readpaper.com/new)
-* 论文阅读，学术趋势等
-
-<p align=center>
-  <img src="/images/cv/readpaper.png" width="80%">
-</p>
-
-Publications
-======
-Details in [Publications Page](https://wangjunjie-ai.github.io/publications/)
-
-  <ul>{% for post in site.publications reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul>
-  
-Talks
-======
-  <ul>{% for post in site.talks reversed %}
-    {% include archive-single-talk-cv.html  %}
-  {% endfor %}</ul>
-  
-<!-- Teaching
-======
-  <ul>{% for post in site.teaching reversed %}
-    {% include archive-single-cv.html %}
-  {% endfor %}</ul> -->
-  
-MOOC 证书
-======
-
-主要是大一和大二期间获得的MOOC证书，约40张
-
-<p align="center">
-  <img src="/images/cv/c3.png" width="80%"><br>
-  <img src="/images/cv/c4.png" width="80%"><br>
-  <img src="/images/cv/c5.png" width="80%"><br>
-  <img src="/images/cv/c6.png" width="80%"><br>
-  <img src="/images/cv/c6.png" width="80%">
-</p>
-
-Language
-======
-* 中文 / 英语 / 粤语 / 日语
+<div class="hp-section">
+  <h2 class="hp-section-title">
+    <span class="lang-zh">论文与项目</span>
+    <span class="lang-en">Publications &amp; Projects</span>
+  </h2>
+  <p class="hp-item-desc lang-zh">
+    全部 6 篇第一作者论文与开源项目详见 <a href="/">主页</a>、<a href="/publications/">Publications</a> 与 <a href="/portfolio/">Projects</a>。
+  </p>
+  <p class="hp-item-desc lang-en">
+    See <a href="/">Home</a>, <a href="/publications/">Publications</a>, and <a href="/portfolio/">Projects</a> for all 6 first-author papers and open-source projects.
+  </p>
+</div>

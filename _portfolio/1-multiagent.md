@@ -1,3 +1,9 @@
+---
+title: "MultiAgent-Search: Multi-Agent Image Geo-Localization"
+excerpt: "Multi-agent system built on InternLM for image geo-localization (Top-10 Project, Shanghai AI Lab InternLM Camp)."
+collection: portfolio
+---
+
 # MultiAgent-Search：基于多智能体识别图像位置
 
 ![GitHub License](https://img.shields.io/github/license/VovyH/MultiAgent-Search?tab=MIT-1-ov-file)
