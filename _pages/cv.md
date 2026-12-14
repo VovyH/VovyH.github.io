@@ -29,7 +29,7 @@ redirect_from:
         <div>
           <span class="hp-item-title lang-zh">上海工程技术大学</span>
           <span class="hp-item-title lang-en">Shanghai University of Engineering Science</span>
-          <span class="hp-item-role lang-zh">电子电气工程学院 · 电子信息 · 硕士</span>
+          <span class="hp-item-role lang-zh">电子信息 · 硕士</span>
           <span class="hp-item-role lang-en">M.Eng. in Electronic Information</span>
         </div>
         <span class="hp-item-date">2024.09 – 2027.06</span>
@@ -40,7 +40,7 @@ redirect_from:
         <div>
           <span class="hp-item-title lang-zh">长沙理工大学</span>
           <span class="hp-item-title lang-en">Changsha University of Science &amp; Technology</span>
-          <span class="hp-item-role lang-zh">城南学院 · 计算机科学与技术 · 本科</span>
+          <span class="hp-item-role lang-zh">计算机科学与技术 · 本科</span>
           <span class="hp-item-role lang-en">B.Eng. in Computer Science and Technology</span>
         </div>
         <span class="hp-item-date">2020.09 – 2024.06</span>
