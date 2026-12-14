@@ -34,8 +34,8 @@ redirect_from:
     <li class="ap-row">
       <div class="ap-row-head">
         <div>
-          <span class="ap-title lang-zh">公牛集团</span>
-          <span class="ap-title lang-en">Bull Group</span>
+          <span class="ap-title lang-zh">公牛集团深圳AI研究院</span>
+          <span class="ap-title lang-en">Bull Group Shenzhen AI Research Institute</span>
           <span class="ap-sub lang-zh">算法研发</span>
           <span class="ap-sub lang-en">Algorithm Engineer</span>
         </div>

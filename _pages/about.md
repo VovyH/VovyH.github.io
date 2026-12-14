@@ -7,21 +7,24 @@ redirect_from:
   - /about.html
 ---
 
-<header class="vp-fade is-visible">
-  <h1>
-    <span class="lang-zh">邬雨航</span>
-    <span class="lang-en">Yuhang Wu (邬雨航)</span>
-  </h1>
-  <p class="lang-zh">
-    目前就职于<strong>追一科技</strong>，从事垂域大模型后训练、在线领域适配与数据迭代优化研究。<br />
-    <strong>研究方向：</strong>大模型后训练、模型剪枝与蒸馏、数据增广、Agent 开发、IMU/Audio 姿态行为估计。<br />
-    <strong>联系我：</strong>邮箱 <a href="mailto:vovyh0514@gmail.com">vovyh0514@gmail.com</a> &nbsp;|&nbsp; GitHub <a href="https://github.com/VovyH" target="_blank" rel="noopener">github.com/VovyH</a> &nbsp;|&nbsp; 最新工作 <a href="https://vovyh.github.io/IPD/" target="_blank" rel="noopener">IPD Project</a>
-  </p>
-  <p class="lang-en">
-    Currently working at <strong>Zhuiyi Technology</strong> on vertical-domain LLM post-training, online domain adaptation, and iterative data optimization.<br />
-    <strong>Research Interests:</strong> LLM Post-Training, Model Pruning &amp; Distillation, Data Augmentation, Agent Systems, IMU/Audio Behavior Estimation.<br />
-    <strong>Contact:</strong> <a href="mailto:vovyh0514@gmail.com">vovyh0514@gmail.com</a> &nbsp;|&nbsp; <a href="https://github.com/VovyH" target="_blank" rel="noopener">github.com/VovyH</a> &nbsp;|&nbsp; Latest <a href="https://vovyh.github.io/IPD/" target="_blank" rel="noopener">IPD Project</a>
-  </p>
+<header class="resume-header vp-fade is-visible">
+  <div class="resume-header-text">
+    <h1>
+      <span class="lang-zh">邬雨航</span>
+      <span class="lang-en">Yuhang Wu (邬雨航)</span>
+    </h1>
+    <p class="lang-zh">
+      目前就职于<strong>追一科技</strong>，从事垂域大模型后训练、在线领域适配与数据迭代优化研究。<br />
+      <strong>研究方向：</strong>大模型后训练、模型剪枝与蒸馏、数据增广、Agent 开发、IMU/Audio 姿态行为估计。<br />
+      <strong>联系我：</strong>邮箱 <a href="mailto:vovyh0514@gmail.com">vovyh0514@gmail.com</a> &nbsp;|&nbsp; GitHub <a href="https://github.com/VovyH" target="_blank" rel="noopener">github.com/VovyH</a> &nbsp;|&nbsp; 最新工作 <a href="https://vovyh.github.io/IPD/" target="_blank" rel="noopener">IPD Project</a>
+    </p>
+    <p class="lang-en">
+      Currently working at <strong>Zhuiyi Technology</strong> on vertical-domain LLM post-training, online domain adaptation, and iterative data optimization.<br />
+      <strong>Research Interests:</strong> LLM Post-Training, Model Pruning &amp; Distillation, Data Augmentation, Agent Systems, IMU/Audio Behavior Estimation.<br />
+      <strong>Contact:</strong> <a href="mailto:vovyh0514@gmail.com">vovyh0514@gmail.com</a> &nbsp;|&nbsp; <a href="https://github.com/VovyH" target="_blank" rel="noopener">github.com/VovyH</a> &nbsp;|&nbsp; Latest <a href="https://vovyh.github.io/IPD/" target="_blank" rel="noopener">IPD Project</a>
+    </p>
+  </div>
+  <img class="resume-avatar" src="/images/avatar.jpg" alt="Yuhang Wu (邬雨航)" />
 </header>
 
 <section class="vp-fade">
@@ -47,8 +50,8 @@ redirect_from:
   <div class="entry">
     <p class="entry-head">
       <span class="entry-date">2026.09 – 2026.10</span>
-      <strong class="lang-zh">公牛集团</strong>
-      <strong class="lang-en">Bull Group</strong>
+      <strong class="lang-zh">公牛集团深圳AI研究院</strong>
+      <strong class="lang-en">Bull Group Shenzhen AI Research Institute</strong>
       <span class="VPBadge tip lang-zh">算法研发</span>
       <span class="VPBadge tip lang-en">Algorithm Engineer</span>
     </p>

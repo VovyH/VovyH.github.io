@@ -353,6 +353,31 @@
     .outline-link.active { color: var(--vp-c-brand-1); }
 
     /* Document Prose (.vp-doc) */
+    .resume-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 28px;
+    }
+    .resume-header-text {
+      flex: 1 1 auto;
+      min-width: 0;
+    }
+    .resume-avatar {
+      width: 96px;
+      height: 118px;
+      object-fit: cover;
+      object-position: center top;
+      border-radius: 6px;
+      border: 1px solid var(--vp-c-border);
+      flex-shrink: 0;
+      transition: transform 0.25s ease, border-color 0.25s ease;
+    }
+    .resume-avatar:hover {
+      transform: scale(1.02);
+      border-color: var(--vp-c-brand-1);
+    }
+
     .vp-doc h1 {
       margin: 0 0 18px;
       font-size: 32px;
@@ -524,6 +549,8 @@
       .VPNavBar-inner { padding: 0 20px; }
       .VPNavLinks { display: none; }
       .VPNavDivider { display: none; }
+      .resume-header { flex-direction: column-reverse; align-items: flex-start; gap: 16px; }
+      .resume-avatar { width: 84px; height: 104px; }
       .vp-doc h1 { font-size: 28px; line-height: 36px; }
       .vp-doc h2 { font-size: 21px; margin-top: 36px; }
       .header-anchor { display: none; }
