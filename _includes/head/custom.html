@@ -19,238 +19,194 @@
       var lang = saved || ((navigator.language || '').toLowerCase().indexOf('zh') === 0 ? 'zh' : 'en');
       document.documentElement.setAttribute('data-lang', lang);
     } catch (e) {
-      document.documentElement.setAttribute('data-lang', 'en');
+      document.documentElement.setAttribute('data-lang', 'zh');
     }
   })();
-  function setSiteLang(lang) {
-    document.documentElement.setAttribute('data-lang', lang);
-    try { localStorage.setItem('vovyh-lang', lang); } catch (e) {}
-    document.querySelectorAll('.hp-lang-btn').forEach(function (btn) {
-      btn.classList.toggle('is-active', btn.getAttribute('data-set-lang') === lang);
-    });
-  }
   document.addEventListener('DOMContentLoaded', function () {
-    var cur = document.documentElement.getAttribute('data-lang') || 'en';
-    document.querySelectorAll('.hp-lang-btn').forEach(function (btn) {
-      btn.classList.toggle('is-active', btn.getAttribute('data-set-lang') === cur);
-      btn.addEventListener('click', function () {
-        setSiteLang(btn.getAttribute('data-set-lang'));
+    function applyLang(lang) {
+      document.documentElement.setAttribute('data-lang', lang);
+      try { localStorage.setItem('vovyh-lang', lang); } catch (e) {}
+      document.querySelectorAll('.lang-link').forEach(function (el) {
+        el.classList.toggle('is-active', el.getAttribute('data-set-lang') === lang);
+      });
+    }
+    applyLang(document.documentElement.getAttribute('data-lang') || 'zh');
+    document.querySelectorAll('.lang-link').forEach(function (el) {
+      el.addEventListener('click', function (e) {
+        e.preventDefault();
+        applyLang(el.getAttribute('data-set-lang'));
       });
     });
+
+    // Subtle scroll reveal for sections
+    var targets = document.querySelectorAll('.ap-reveal');
+    if ('IntersectionObserver' in window && targets.length) {
+      var io = new IntersectionObserver(function (entries) {
+        entries.forEach(function (entry) {
+          if (entry.isIntersecting) {
+            entry.target.classList.add('is-visible');
+            io.unobserve(entry.target);
+          }
+        });
+      }, { threshold: 0.08 });
+      targets.forEach(function (el) { io.observe(el); });
+    } else {
+      targets.forEach(function (el) { el.classList.add('is-visible'); });
+    }
   });
 </script>
 
 <style>
   :root {
-    --hp-surface: #ffffff;
-    --hp-surface-soft: #f8fafc;
-    --hp-border: #e2e8f0;
-    --hp-ink: #0f172a;
-    --hp-muted: #475569;
-    --hp-subtle: #64748b;
-    --hp-accent: #1d4ed8;
-    --hp-accent-soft: #eff6ff;
-    --hp-accent-border: #bfdbfe;
-    --hp-green-bg: #ecfdf5;
-    --hp-green-ink: #065f46;
-    --hp-amber-bg: #fffbeb;
-    --hp-amber-ink: #92400e;
-    --hp-slate-bg: #f1f5f9;
-    --hp-slate-ink: #334155;
+    --ap-border: #e5e7eb;
+    --ap-hover-bg: rgba(0, 0, 0, 0.025);
+    --ap-muted: #525866;
+    --ap-subtle: #767d8a;
+    --ap-accent: #2f7f93;
+    --ap-venue-bg: #f3f4f6;
+    --ap-venue-ink: #374151;
   }
   html[data-theme="dark"] {
-    --hp-surface: #3c3c3c;
-    --hp-surface-soft: #353535;
-    --hp-border: #5a5a5a;
-    --hp-ink: #f8fafc;
-    --hp-muted: #d1d5db;
-    --hp-subtle: #b0b7c3;
-    --hp-accent: #38bdf8;
-    --hp-accent-soft: rgba(56, 189, 248, 0.14);
-    --hp-accent-border: rgba(56, 189, 248, 0.35);
-    --hp-green-bg: rgba(16, 185, 129, 0.18);
-    --hp-green-ink: #6ee7b7;
-    --hp-amber-bg: rgba(245, 158, 11, 0.18);
-    --hp-amber-ink: #fcd34d;
-    --hp-slate-bg: rgba(148, 163, 184, 0.18);
-    --hp-slate-ink: #e2e8f0;
+    --ap-border: #5c5c5c;
+    --ap-hover-bg: rgba(255, 255, 255, 0.04);
+    --ap-muted: #d4d4d8;
+    --ap-subtle: #a1a1aa;
+    --ap-accent: #38bdf8;
+    --ap-venue-bg: rgba(255, 255, 255, 0.09);
+    --ap-venue-ink: #e5e7eb;
   }
 
-  /* Bilingual visibility */
   html[data-lang="en"] .lang-zh { display: none !important; }
   html[data-lang="zh"] .lang-en { display: none !important; }
 
-  .hp-topbar {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
-    margin: 0 0 18px;
-    padding-bottom: 12px;
-    border-bottom: 1px solid var(--hp-border);
+  /* Subtle refinement on classic AcademicPages avatar & links */
+  .author__avatar img {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
   }
-  .hp-tagline {
-    font-size: 0.92rem;
-    color: var(--hp-subtle);
-    margin: 0;
-  }
-  .hp-lang-switch {
-    display: inline-flex;
-    align-items: center;
-    background: var(--hp-surface-soft);
-    border: 1px solid var(--hp-border);
-    border-radius: 999px;
-    padding: 2px;
-    flex-shrink: 0;
-  }
-  .hp-lang-btn {
-    border: 0;
-    background: transparent;
-    color: var(--hp-muted);
-    font-size: 0.78rem;
-    font-weight: 600;
-    padding: 4px 11px;
-    border-radius: 999px;
-    cursor: pointer;
-    line-height: 1.2;
-    transition: background 0.15s ease, color 0.15s ease;
-  }
-  .hp-lang-btn.is-active {
-    background: var(--hp-accent);
-    color: #ffffff;
-  }
-  html[data-theme="dark"] .hp-lang-btn.is-active {
-    color: #0f172a;
+  .author__avatar img:hover {
+    transform: scale(1.03);
   }
 
-  .hp-intro {
-    font-size: 0.98rem;
-    line-height: 1.75;
-    margin: 0 0 14px;
+  .page__content a {
+    text-decoration: none;
+    background-image: linear-gradient(currentColor, currentColor);
+    background-position: 0% 100%;
+    background-repeat: no-repeat;
+    background-size: 0% 1px;
+    transition: background-size 0.22s ease, color 0.18s ease;
   }
-  .hp-tags {
+  .page__content a:hover {
+    background-size: 100% 1px;
+  }
+
+  /* Minimalist language switcher */
+  .ap-lang-bar {
     display: flex;
-    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
     gap: 8px;
-    margin: 12px 0 26px;
+    margin: -8px 0 12px;
+    font-size: 0.82rem;
+    color: var(--ap-subtle);
   }
-  .hp-tag {
-    display: inline-block;
-    font-size: 0.8rem;
-    font-weight: 500;
-    padding: 4px 11px;
-    border-radius: 999px;
-    background: var(--hp-surface-soft);
-    border: 1px solid var(--hp-border);
-    color: var(--hp-muted);
+  .ap-lang-bar .lang-link {
+    cursor: pointer;
+    color: var(--ap-subtle);
+    font-weight: 400;
+    background-image: none;
   }
-
-  .hp-section {
-    margin: 28px 0 0;
-  }
-  .hp-section-title {
-    font-size: 1.18rem;
+  .ap-lang-bar .lang-link.is-active {
+    color: var(--ap-accent);
     font-weight: 700;
-    margin: 0 0 14px;
-    padding-bottom: 6px;
-    border-bottom: 1px solid var(--hp-border);
-    letter-spacing: -0.01em;
   }
 
-  .hp-list {
+  /* Gentle entrance motion */
+  .ap-reveal {
+    opacity: 0;
+    transform: translateY(8px);
+    transition: opacity 0.42s ease, transform 0.42s ease;
+  }
+  .ap-reveal.is-visible {
+    opacity: 1;
+    transform: translateY(0);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .ap-reveal { opacity: 1; transform: none; transition: none; }
+  }
+
+  /* Clean, understated academic sections (no heavy boxes) */
+  .ap-section {
+    margin-top: 26px;
+  }
+  .ap-section h2 {
+    font-size: 1.15rem;
+    margin: 0 0 12px;
+    padding-bottom: 6px;
+    border-bottom: 1px solid var(--ap-border);
+  }
+  .ap-list {
     list-style: none;
     margin: 0;
     padding: 0;
   }
-  .hp-item {
-    padding: 12px 14px;
-    margin-bottom: 10px;
-    border: 1px solid var(--hp-border);
-    border-radius: 10px;
-    background: var(--hp-surface);
-    transition: border-color 0.15s ease;
+  .ap-row {
+    padding: 9px 10px 9px 12px;
+    margin: 0 -10px 4px -12px;
+    border-left: 2px solid transparent;
+    border-radius: 3px;
+    transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
   }
-  .hp-item:hover {
-    border-color: var(--hp-accent-border);
+  .ap-row:hover {
+    border-left-color: var(--ap-accent);
+    background-color: var(--ap-hover-bg);
+    transform: translateX(3px);
   }
-  .hp-item-head {
+  .ap-row-head {
     display: flex;
     flex-wrap: wrap;
-    align-items: baseline;
     justify-content: space-between;
-    gap: 6px 12px;
-    margin-bottom: 5px;
+    align-items: baseline;
+    gap: 4px 12px;
   }
-  .hp-item-title {
-    font-weight: 700;
-    font-size: 0.96rem;
-    color: var(--hp-ink);
+  .ap-title {
+    font-weight: 600;
+    font-size: 0.95rem;
   }
-  .hp-item-role {
-    font-weight: 500;
+  .ap-sub {
     font-size: 0.86rem;
-    color: var(--hp-muted);
+    color: var(--ap-subtle);
     margin-left: 6px;
   }
-  .hp-item-date {
-    font-size: 0.8rem;
-    color: var(--hp-subtle);
+  .ap-date {
+    font-size: 0.82rem;
+    color: var(--ap-subtle);
     font-variant-numeric: tabular-nums;
     white-space: nowrap;
   }
-  .hp-item-desc {
-    margin: 0;
-    font-size: 0.89rem;
+  .ap-desc {
+    margin: 3px 0 0;
+    font-size: 0.88rem;
     line-height: 1.62;
-    color: var(--hp-muted);
+    color: var(--ap-muted);
   }
-
-  .hp-pub-top {
-    display: flex;
-    flex-wrap: wrap;
-    align-items: center;
-    gap: 6px 8px;
-    margin-bottom: 5px;
-  }
-  .hp-badge {
+  .ap-venue {
     display: inline-block;
-    font-size: 0.72rem;
-    font-weight: 700;
-    padding: 2px 8px;
-    border-radius: 6px;
-    letter-spacing: 0.01em;
+    font-size: 0.74rem;
+    font-weight: 600;
+    padding: 1px 6px;
+    border-radius: 3px;
+    background: var(--ap-venue-bg);
+    color: var(--ap-venue-ink);
+    margin-right: 6px;
+    vertical-align: 1px;
+  }
+  .ap-links {
+    margin-left: 6px;
+    font-size: 0.82rem;
     white-space: nowrap;
   }
-  .hp-badge-conf { background: var(--hp-green-bg); color: var(--hp-green-ink); }
-  .hp-badge-preprint { background: var(--hp-accent-soft); color: var(--hp-accent); }
-  .hp-badge-review { background: var(--hp-amber-bg); color: var(--hp-amber-ink); }
-  .hp-badge-role { background: var(--hp-slate-bg); color: var(--hp-slate-ink); font-weight: 600; }
-
-  .hp-links {
-    display: inline-flex;
-    flex-wrap: wrap;
-    gap: 6px;
-    margin-top: 7px;
-  }
-  .hp-link-pill {
-    display: inline-block;
-    font-size: 0.76rem;
-    font-weight: 600;
-    padding: 2px 9px;
-    border-radius: 6px;
-    border: 1px solid var(--hp-border);
-    background: var(--hp-surface-soft);
-    color: var(--hp-accent) !important;
-    text-decoration: none !important;
-    transition: border-color 0.15s ease, background 0.15s ease;
-  }
-  .hp-link-pill:hover {
-    border-color: var(--hp-accent);
-    background: var(--hp-accent-soft);
-  }
-
-  @media (max-width: 640px) {
-    .hp-topbar { flex-direction: column; align-items: flex-start; }
+  .ap-links a {
+    margin-right: 4px;
   }
 </style>
 
